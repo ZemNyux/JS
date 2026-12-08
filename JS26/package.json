@@ -1,7 +1,7 @@
 {
-  "name": " ",
+  "name": "js26",
   "version": "0.0.1",
-  "description": "",
+  "description": "отримання файлів і POST-запит",
   "private": true,
   "keywords": [
     ""

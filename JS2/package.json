@@ -1,7 +1,7 @@
 {
-  "name": "JS2",
+  "name": "js2",
   "version": "1.0.0",
-  "description": "",
+  "description": "перший скрипт і сітка div-ів",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
